@@ -128,21 +128,24 @@ public class App {
             }
         }
 //        System.out.println(dataArr[0]);
-        
+
         User user[] = new User[dataArr.length];     // 유저 객체
         for (int i = 0; i < dataArr.length; i++) {
             String[] dataSplit = dataArr[i].split(",");        // 쉼표로 값 분리
 
             // 데이트+타임 값 미리 넣기
+            int id = Integer.parseInt(dataSplit[0]);
+            String firstName = dataSplit[1];
+            String lastName = dataSplit[2];
+            String email = dataSplit[3];
+            String gender = dataSplit[4];
             LocalDate birthday = dataSplit[5].isEmpty() ? null : LocalDate.parse(dataSplit[5], DateTimeFormatter.ofPattern("yyyy/MM/dd"));
             LocalDate localDate = LocalDate.parse(dataSplit[6]);
             LocalTime localTime = LocalTime.parse(dataSplit[7], DateTimeFormatter.ofPattern("H:mm"));
             LocalDateTime localDateTime = LocalDateTime.parse(dataSplit[8]);
 
             // 유저에 넣기
-            user[i] = new User(
-                    Integer.parseInt(dataSplit[0]), dataSplit[1], dataSplit[2], dataSplit[3], dataSplit[4],
-                    birthday, localDate, localTime, localDateTime);
+            user[i] = new User(id, firstName, lastName, email, gender, birthday, localDate, localTime, localDateTime);
         }
 
         // 출력
