@@ -6,15 +6,15 @@ import java.time.LocalTime;
 
 public class User {
 
-    int id;
-    String firstName;
-    String lastName;
-    String email;
-    String gender;
-    LocalDate birthday;
-    LocalDate reservationDate;
-    LocalTime reservationTime;
-    LocalDateTime createdAt;
+    private int id;
+    private String firstName;
+    private String lastName;
+    private String email;
+    private String gender;
+    private LocalDate birthday;
+    private LocalDate reservationDate;
+    private LocalTime reservationTime;
+    private LocalDateTime createdAt;
 
     public User() {
     }

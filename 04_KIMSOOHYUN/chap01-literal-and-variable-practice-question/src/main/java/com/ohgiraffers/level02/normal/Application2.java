@@ -22,6 +22,5 @@ public class Application2 {
         System.out.println("총점 : " + total);
         System.out.println("평균 : " + average);
 
-
     }
 }
